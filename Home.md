@@ -1,0 +1,3 @@
+Desde el perfil de un administrativo de puede listar los datos del docente,del administrativo, o buscar a 1 solo profesor por cedula y categoria. el administrativo puede crear un usuario y una contraseña para el docente, por lo tanto al momento de crearla se coloca un email, a este email llegara la contraseña y el usuario donde el administrativo o docente podra usar para logearse a la aplicacion.
+
+desde el lado del profesor, luego de que los administrativo le envien su usuario y contraseña por correo, puede entrar a la aplicacion, aqui se le mostrara una pestaña de registro y de perfil, lo correcto es que se registre primero antes de ver su perfil, ya que si no se a registrado,no tendra informacion que mostrar.
